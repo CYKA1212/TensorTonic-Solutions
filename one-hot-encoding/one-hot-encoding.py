@@ -6,14 +6,14 @@ def one_hot(y: list, num_classes=None) -> np.ndarray:
     """
     # Write code here
     K=0
-    if(num_classes==None): 
-        K=max(y)+1
-    else:
+    if num_classes!=None:
         K=num_classes
-    answer=[]
+    else:
+        K=max(y)+1
+    ans=[]
     for i in range(len(y)):
-        appender=[0.0]*K
-        appender[y[i]]=1.0
-        answer.append(appender)
-    return answer
+        appender=[0]*K
+        appender[y[i]]=1
+        ans.append(appender)
+    return ans
     pass
