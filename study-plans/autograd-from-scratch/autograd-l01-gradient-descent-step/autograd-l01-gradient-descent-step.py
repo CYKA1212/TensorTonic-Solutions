@@ -4,10 +4,12 @@ def gradient_descent_step(values: list, gradients: list, learning_rate: float) -
     """
     Returns a fresh list of updated values and the predicted objective change.
     """
-    ans=[]
-    va=0
+    sum=0
     for i in range(len(values)):
-        ans.append(values[i]-learning_rate*gradients[i])
-        va+=-1*learning_rate*gradients[i]*gradients[i]
-    return (ans, va)
+        sum+=gradients[i]*gradients[i]
+    L=-1*learning_rate*sum
+    va=[]
+    for i in range(len(values)):
+        va.append(values[i]-learning_rate*gradients[i])
+    return (va, L)
     pass
