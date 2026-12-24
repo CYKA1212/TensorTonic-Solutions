@@ -76,6 +76,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Winsorization | Winsorize numeric data by clipping values below and above the requested percentile thresholds. | https://www.tensortonic.com/problems/winsorization |
 | Word Count Dictionary | Count token occurrences in text and return a dictionary mapping each distinct word to its frequency. | https://www.tensortonic.com/problems/word-count-dict |
 | Implement z-Score Standardization | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. | https://www.tensortonic.com/problems/zscore-standardization |
+| Per-Class Sensitivity and Precision |  | https://www.tensortonic.com/projects/ecg-heartbeat/ecg-class-metrics |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/sarthakdpsdhn)
 <!-- tensortonic:end -->
