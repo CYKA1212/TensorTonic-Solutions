@@ -88,6 +88,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Implement z-Score Standardization | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. | https://www.tensortonic.com/problems/zscore-standardization |
 | Per-Class Sensitivity and Precision |  | https://www.tensortonic.com/projects/ecg-heartbeat/ecg-class-metrics |
 | Precision, Recall and F1 per Frame |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-f1 |
+| ReLU Activation Function | Implement AlexNet's elementwise ReLU activation, preserving positive values while setting negative values to zero. | https://www.tensortonic.com/research/alexnet/alexnet-relu |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/sarthakdpsdhn)
 <!-- tensortonic:end -->
