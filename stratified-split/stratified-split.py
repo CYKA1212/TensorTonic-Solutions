@@ -6,40 +6,40 @@ def stratified_split(X: list, y: list, test_size: float = 0.2, seed: int = 42) -
     """
     # Write code here
     rng=np.random.default_rng(seed)
-    nc=[]
-    n=[]
-    for i in range(max(y)+1):
-        appender=[]
-        ctr=0
-        for j in range(len(y)):
-            if y[j]==i:
-                ctr+=1
-                appender.append(j)
-        n.append(appender)
-        nc.append(ctr)
+    n=max(y)+1
+    nc=[0]*n
+    
+    for i in range(len(y)):
+        nc[y[i]]+=1
     nct=[]
     for i in range(len(nc)):
-        nct.append(min(nc[i]-1, round(nc[i]*test_size)))
+        nct.append(min(round(nc[i]*test_size), nc[i]-1))
+    
     Xtrain=[]
-    ytrain=[]
     Xtest=[]
+    ytrain=[]
     ytest=[]
-    for i in range(len(n)):
-        arr=rng.permutation(n[i])
-        test=arr[0:nct[i]]
-        train=arr[nct[i]:nc[i]]
-        Test=np.sort(np.asarray(test))
-        Train=np.sort(np.asarray(train))
-        for j in range(len(Train)):
-            Xtrain.append(X[Train[j]])
-            ytrain.append(i)
-        for j in range(len(Test)):
-            Xtest.append(X[Test[j]])
-            ytest.append(i)
-    dict={}
-    dict["X_train"]=np.asarray(Xtrain)
-    dict["X_test"]=np.asarray(Xtest)
-    dict["y_train"]=np.asarray(ytrain)
-    dict["y_test"]=np.asarray(ytest)
-    return dict
+    c=[]
+    for i in range(n):
+        appender=[]
+        for j in range(len(y)):
+            if y[j]==i:
+                appender.append(j)
+        c.append(appender)
+    for i in range(len(c)):
+        shuf=rng.permutation(c[i])
+        for j in range(len(shuf)):
+            if j<nct[i]:
+                Xtest.append(X[shuf[j]])
+                ytest.append(i)
+            else:
+                Xtrain.append(X[shuf[j]])
+                ytrain.append(i)
+    Xtrain.sort()
+    Xtest.sort()
+    
+    
+    return {"X_train": np.asarray(Xtrain), "X_test": np.asarray(Xtest), "y_train": ytrain, "y_test": ytest}    
+        
+        
     pass
