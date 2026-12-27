@@ -6,10 +6,11 @@ def scalar_neuron_module(inputs: torch.Tensor, weights: torch.Tensor, bias: torc
     """
     a=0
     for i in range(len(inputs)):
-        a+=inputs[i]*weights[i]
+        a+=weights[i]*inputs[i]
     a+=bias
-    if nonlinear==False:
-        return a
-    else:
+    if nonlinear==True:
         return torch.tanh(a)
+    else:
+        return a
+    
     pass
