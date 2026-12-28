@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Implement Adam Optimizer Step](https://www.tensortonic.com/problems/adam-optimizer?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one vectorized Adam optimizer step in NumPy with first and second moments, bias correction, and elementwise parameter updates. |
+| [Implement AdamW (Decoupled Weight Decay)](https://www.tensortonic.com/problems/adamw-optimizer?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one AdamW optimizer step in NumPy with first and second moments plus decoupled weight decay. |
 | [Compute AUC (Area Under ROC)](https://www.tensortonic.com/problems/auc?utm_source=github&utm_medium=community&utm_campaign=solutions) | Calculate binary-classification ROC AUC from false-positive and true-positive rates using trapezoidal integration. |
 | [Apply a Gradient-Descent Step](https://www.tensortonic.com/problems/autograd-l01-gradient-descent-step?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply one NumPy gradient-descent update and compute the first-order predicted objective change without mutating inputs. |
 | [Measure Scalar Expression Partials](https://www.tensortonic.com/problems/autograd-l01-scalar-expression-partials?utm_source=github&utm_medium=community&utm_campaign=solutions) | Estimate the three partial derivatives of a scalar expression by perturbing one input at a time. |
