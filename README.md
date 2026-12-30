@@ -106,6 +106,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Per-Class Sensitivity and Precision](https://www.tensortonic.com/projects/ecg-heartbeat/ecg-class-metrics?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Precision, Recall and F1 per Frame](https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-f1?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Data Augmentation](https://www.tensortonic.com/research/alexnet/alexnet-augmentation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement AlexNet image augmentation operations for deterministic crops, horizontal flips, and intensity changes. |
+| [AlexNet Convolution Layer](https://www.tensortonic.com/research/alexnet/alexnet-conv-layers?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement an AlexNet convolutional layer with learned filters, bias, stride, padding, and multi-channel outputs. |
 | [Dropout Regularization](https://www.tensortonic.com/research/alexnet/alexnet-dropout?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement inverted dropout for AlexNet with seeded masks and training-versus-inference behavior. |
 | [ReLU Activation Function](https://www.tensortonic.com/research/alexnet/alexnet-relu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement AlexNet's elementwise ReLU activation, preserving positive values while setting negative values to zero. |
 
