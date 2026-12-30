@@ -105,6 +105,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
 | [Per-Class Sensitivity and Precision](https://www.tensortonic.com/projects/ecg-heartbeat/ecg-class-metrics?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Precision, Recall and F1 per Frame](https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-f1?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Data Augmentation](https://www.tensortonic.com/research/alexnet/alexnet-augmentation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement AlexNet image augmentation operations for deterministic crops, horizontal flips, and intensity changes. |
 | [Dropout Regularization](https://www.tensortonic.com/research/alexnet/alexnet-dropout?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement inverted dropout for AlexNet with seeded masks and training-versus-inference behavior. |
 | [ReLU Activation Function](https://www.tensortonic.com/research/alexnet/alexnet-relu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement AlexNet's elementwise ReLU activation, preserving positive values while setting negative values to zero. |
 
