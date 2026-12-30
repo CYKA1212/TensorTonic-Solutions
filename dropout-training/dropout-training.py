@@ -11,12 +11,15 @@ def dropout(
     # Write code here
     X=np.asarray(x)
     if rng!=None:
-        pu=rng.random(X.shape)
+        
+        a=rng.random(X.shape)
     else:
         rng=np.random.default_rng(seed)
-        pu=rng.random(X.shape)
+        a=rng.random(X.shape)
     scale=1/(1-p)
-    pattern=(pu>=p)*scale
-    ans=X*pattern
-    return (ans, pattern)
+    mask=a<=1-p
+    amask=mask.astype(int)
+    output=amask*x*scale
+    dropout=amask*scale
+    return (output, dropout)
     pass
