@@ -111,6 +111,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [AlexNet Convolution Layer](https://www.tensortonic.com/research/alexnet/alexnet-conv-layers?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement an AlexNet convolutional layer with learned filters, bias, stride, padding, and multi-channel outputs. |
 | [Dropout Regularization](https://www.tensortonic.com/research/alexnet/alexnet-dropout?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement inverted dropout for AlexNet with seeded masks and training-versus-inference behavior. |
 | [ReLU Activation Function](https://www.tensortonic.com/research/alexnet/alexnet-relu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement AlexNet's elementwise ReLU activation, preserving positive values while setting negative values to zero. |
+| [VGG Conv Block](https://www.tensortonic.com/research/vgg/vgg-conv-block?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a VGG convolutional block as sequential channel projections with ReLU activation at every spatial position. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/sarthakdpsdhn?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
